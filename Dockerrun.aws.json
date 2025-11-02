@@ -1,0 +1,32 @@
+{
+    "AWSEBDockerrunVersion": "1",
+    "Image":{
+        "Name": "giusencito/chevil-frontend",
+        "Update": "true"
+    },
+    "Ports":[
+        {
+           "ContainerPort":"3000"
+        }
+    ]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
